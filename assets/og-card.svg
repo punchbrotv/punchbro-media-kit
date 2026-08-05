@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">PunchBro media kit</title>
+  <desc id="desc">Gaming hardware, useful tech, honest testing</desc>
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="10%" r="80%">
+      <stop offset="0" stop-color="#173f43"/>
+      <stop offset="1" stop-color="#071418"/>
+    </radialGradient>
+    <clipPath id="profile-clip">
+      <circle cx="108" cy="106" r="38"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="1070" cy="580" r="330" fill="none" stroke="#9df96b" stroke-opacity=".13" stroke-width="2"/>
+  <circle cx="1070" cy="580" r="245" fill="none" stroke="#9df96b" stroke-opacity=".08" stroke-width="54"/>
+  <image href="profile.png" x="70" y="68" width="76" height="76" preserveAspectRatio="xMidYMid slice" clip-path="url(#profile-clip)"/>
+  <circle cx="108" cy="106" r="40" fill="none" stroke="#9df96b" stroke-width="4"/>
+  <text x="174" y="116" fill="#f3f4e8" font-family="Arial, sans-serif" font-size="36" font-weight="800">PunchBro</text>
+  <text x="70" y="310" fill="#f3f4e8" font-family="Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-5">MEDIA KIT</text>
+  <text x="75" y="380" fill="#9df96b" font-family="Arial, sans-serif" font-size="30" font-weight="700">GAMING HARDWARE / USEFUL TECH / HONEST TESTING</text>
+  <rect x="74" y="467" width="490" height="8" rx="4" fill="#9df96b"/>
+  <rect x="564" y="467" width="172" height="8" rx="4" fill="#61dfe8"/>
+  <rect x="736" y="467" width="104" height="8" rx="4" fill="#ff9366"/>
+  <text x="75" y="540" fill="#c8d2cc" font-family="Arial, sans-serif" font-size="26">US based / Five-platform distribution</text>
+</svg>
