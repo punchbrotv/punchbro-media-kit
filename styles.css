@@ -487,7 +487,7 @@ button:focus-visible {
 
 .platform-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
 }
 
@@ -1139,10 +1139,6 @@ nav a:focus-visible {
   --platform-bg: linear-gradient(145deg, #1768d4, #23a9e6);
 }
 
-.platform-rednote {
-  --platform-bg: linear-gradient(145deg, #ff2442, #ff734c);
-}
-
 .platform-icon {
   width: 54px;
   height: 54px;
@@ -1521,10 +1517,6 @@ nav a:focus-visible {
     aspect-ratio: auto;
   }
 
-  .platform-rednote {
-    grid-column: 1 / -1;
-  }
-
   .sticky-heading {
     position: static;
   }
@@ -1585,7 +1577,6 @@ nav a:focus-visible {
     grid-template-columns: 1fr;
   }
 
-  .platform-rednote,
   .work-card-cross-platform {
     grid-column: auto;
   }
