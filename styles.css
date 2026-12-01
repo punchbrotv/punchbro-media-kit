@@ -939,34 +939,80 @@ nav a:focus-visible {
 }
 
 .kit-opening {
-  padding-block: clamp(2rem, 5vw, 4rem);
-  background:
-    radial-gradient(circle at 8% 20%, rgba(255, 216, 77, 0.55), transparent 24rem),
-    radial-gradient(circle at 88% 16%, rgba(75, 195, 255, 0.32), transparent 26rem),
-    radial-gradient(circle at 66% 88%, rgba(244, 63, 145, 0.2), transparent 28rem),
-    linear-gradient(135deg, #fffdf8 0%, #fff4fb 48%, #effaff 100%);
+  padding-block: clamp(2rem, 4vw, 3.25rem);
+  background: #faf9f6;
+}
+
+.kit-opening .shell {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  align-items: center;
+  gap: 2rem clamp(2rem, 6vw, 5rem);
 }
 
 .opening-intro h1 {
-  max-width: 42ch;
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.45rem, 2vw, 1.8rem);
+}
+
+.opening-intro p {
+  max-width: 58ch;
   margin: 0;
-  color: var(--ink);
-  font-size: clamp(1.5rem, 3.2vw, 2.9rem);
-  line-height: 1.15;
-  letter-spacing: -0.035em;
+  color: #464357;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.opening-intro .button-row {
+  margin-top: 1.15rem;
+  gap: 0.5rem;
+}
+
+.opening-intro .button {
+  min-height: 44px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.875rem;
+  box-shadow: none;
 }
 
 .opening-stats {
-  margin: clamp(2rem, 4vw, 3.5rem) 0 1rem;
+  padding: 0.4rem 0 0.4rem 2rem;
+  border-left: 2px solid #d2c9ee;
 }
 
-.opening-stats h2 {
-  margin: 0 0 0.4rem;
-  font-size: clamp(1.4rem, 2.5vw, 2.25rem);
+.opening-stats dl {
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.opening-stats dl div {
+  flex: 1;
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+}
+
+.opening-stats dd {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.opening-stats dt,
+.opening-stats p {
+  color: var(--paper-muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
 }
 
 .opening-stats p {
-  margin: 0;
+  margin: 1rem 0 0;
+}
+
+.kit-opening .platform-grid {
+  grid-column: 1 / -1;
 }
 
 .hero::before {
@@ -1130,63 +1176,56 @@ nav a:focus-visible {
 }
 
 .platform-link {
-  --platform-bg: linear-gradient(135deg, #7357d9, #a657d9);
-  min-height: 176px;
-  justify-content: space-between;
-  border: 0;
-  background: var(--platform-bg);
-  color: #ffffff;
-  box-shadow: 0 15px 30px rgba(75, 60, 120, 0.17);
+  position: relative;
+  min-height: 0;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  color: var(--ink);
 }
 
-.platform-link:hover {
-  border-color: transparent;
-  background: var(--platform-bg);
-  filter: saturate(1.08) brightness(1.04);
-  transform: translateY(-5px) rotate(-1deg);
+.platform-link:hover,
+.platform-link:focus-visible {
+  background: white;
+  border-color: var(--purple);
+  transform: none;
 }
 
-.platform-youtube {
-  --platform-bg: linear-gradient(145deg, #ff0033, #e33b7d);
-}
-
-.platform-tiktok {
-  --platform-bg: linear-gradient(145deg, #20243c 20%, #126f80 68%, #e33b7d 130%);
-}
-
-.platform-instagram {
-  --platform-bg: linear-gradient(145deg, #6c3ce8, #df3f91 52%, #ff8b3d);
-}
-
-.platform-facebook {
-  --platform-bg: linear-gradient(145deg, #1768d4, #23a9e6);
-}
+.platform-youtube { --platform-color: #c32340; }
+.platform-tiktok { --platform-color: #155b65; }
+.platform-instagram { --platform-color: #a33580; }
+.platform-facebook { --platform-color: #1665bc; }
 
 .platform-icon {
-  width: 54px;
-  height: 54px;
-  display: grid;
-  place-items: center;
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  border-radius: 16px;
-  background: rgba(255, 255, 255, 0.18);
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.3);
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  color: var(--platform-color);
 }
 
 .platform-icon svg {
   display: block;
+  width: 21px;
+  height: 21px;
   fill: currentColor;
 }
 
 .platform-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.platform-name {
+  margin: 0 0 0.35rem 1.8rem;
+  font-size: 1rem;
 }
 
 .platform-action {
-  color: currentColor;
-  opacity: 0.86;
+  margin-top: 0.35rem;
+  color: var(--paper-muted);
 }
 
 .work {
@@ -1608,10 +1647,24 @@ nav a:focus-visible {
     display: block;
   }
 
-  .platform-link {
-    min-height: 86px;
-    align-items: center;
-    flex-direction: row;
+  .kit-opening .shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+
+  .opening-stats {
+    border: 0;
+    border-top: 1px solid var(--line);
+    padding: 1rem 0 0;
+  }
+
+  .opening-stats dl {
+    gap: 1rem;
+  }
+
+  .kit-opening .platform-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
   }
 
   .metric-card {
