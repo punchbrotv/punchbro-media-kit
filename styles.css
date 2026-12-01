@@ -938,12 +938,35 @@ nav a:focus-visible {
   box-shadow: 0 0 0 4px rgba(244, 63, 145, 0.1);
 }
 
-.hero {
+.kit-opening {
+  padding-block: clamp(2rem, 5vw, 4rem);
   background:
     radial-gradient(circle at 8% 20%, rgba(255, 216, 77, 0.55), transparent 24rem),
     radial-gradient(circle at 88% 16%, rgba(75, 195, 255, 0.32), transparent 26rem),
     radial-gradient(circle at 66% 88%, rgba(244, 63, 145, 0.2), transparent 28rem),
     linear-gradient(135deg, #fffdf8 0%, #fff4fb 48%, #effaff 100%);
+}
+
+.opening-intro h1 {
+  max-width: 42ch;
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.5rem, 3.2vw, 2.9rem);
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+
+.opening-stats {
+  margin: clamp(2rem, 4vw, 3.5rem) 0 1rem;
+}
+
+.opening-stats h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 2.5vw, 2.25rem);
+}
+
+.opening-stats p {
+  margin: 0;
 }
 
 .hero::before {
