@@ -1011,8 +1011,13 @@ nav a:focus-visible {
   margin: 1rem 0 0;
 }
 
-.kit-opening .platform-grid {
+.monthly-stats {
   grid-column: 1 / -1;
+}
+
+.monthly-stats h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
 }
 
 .hero::before {
