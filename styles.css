@@ -1181,33 +1181,47 @@ nav a:focus-visible {
   padding: 1rem;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: white;
-  color: var(--ink);
+  background: var(--platform-bg);
+  color: white;
 }
 
 .platform-link:hover,
 .platform-link:focus-visible {
-  background: white;
+  background: var(--platform-bg);
   border-color: var(--purple);
   transform: none;
 }
 
-.platform-youtube { --platform-color: #c32340; }
-.platform-tiktok { --platform-color: #155b65; }
-.platform-instagram { --platform-color: #a33580; }
-.platform-facebook { --platform-color: #1665bc; }
+.platform-youtube {
+  --platform-bg: linear-gradient(145deg, #ff0033, #e33b7d);
+}
+
+.platform-tiktok {
+  --platform-bg: linear-gradient(145deg, #20243c 20%, #126f80 68%, #e33b7d 130%);
+}
+
+.platform-instagram {
+  --platform-bg: linear-gradient(145deg, #6c3ce8, #df3f91 52%, #ff8b3d);
+}
+
+.platform-facebook {
+  --platform-bg: linear-gradient(145deg, #1768d4, #23a9e6);
+}
 
 .platform-icon {
   position: absolute;
   top: 1rem;
   left: 1rem;
-  color: var(--platform-color);
+  padding: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.48);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.16);
 }
 
 .platform-icon svg {
   display: block;
-  width: 21px;
-  height: 21px;
+  width: 15px;
+  height: 15px;
   fill: currentColor;
 }
 
@@ -1225,7 +1239,7 @@ nav a:focus-visible {
 
 .platform-action {
   margin-top: 0.35rem;
-  color: var(--paper-muted);
+  color: inherit;
 }
 
 .work {
