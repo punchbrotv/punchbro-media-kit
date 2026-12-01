@@ -793,8 +793,23 @@ button:focus-visible {
   box-shadow: var(--shadow);
 }
 
+.creator-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.creator-identity img {
+  width: clamp(48px, 13vw, 72px);
+  height: auto;
+  border-radius: 50%;
+}
+
+.creator-identity p {
+  margin: 0;
+}
+
 .contact-label {
-  margin-bottom: 30px;
   color: var(--lime);
   font-size: 0.72rem;
   font-weight: 850;
@@ -952,7 +967,7 @@ nav a:focus-visible {
 
 .opening-intro h1 {
   margin: 0 0 0.6rem;
-  font-size: clamp(1.45rem, 2vw, 1.8rem);
+  font-size: clamp(1.9rem, 3.3vw, 2.75rem);
 }
 
 .opening-intro p {
