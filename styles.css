@@ -772,17 +772,10 @@ button:focus-visible {
   align-items: start;
 }
 
-.contact-grid > div > p:not(.kicker, .copy-status) {
+.contact-grid > div > p:not(.kicker) {
   max-width: 720px;
   color: var(--paper-muted);
   font-size: 1.1rem;
-}
-
-.copy-status {
-  min-height: 25px;
-  margin-top: 15px;
-  color: var(--lime);
-  white-space: pre-line;
 }
 
 .contact-card {
@@ -1510,12 +1503,8 @@ nav a:focus-visible {
   color: var(--ink);
 }
 
-.contact-grid > div > p:not(.kicker, .copy-status) {
+.contact-grid > div > p:not(.kicker) {
   color: var(--paper-muted);
-}
-
-.copy-status {
-  color: #6750a8;
 }
 
 .contact-card {
