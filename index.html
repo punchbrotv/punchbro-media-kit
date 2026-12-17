@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="studio">
 <head>
   <meta charset="utf-8">
   <script>
     (function () {
       var KEY = "punchbro-media-kit-theme", OK = ["current", "studio", "dark"];
-      var saved = "current";
-      try { saved = localStorage.getItem(KEY) || "current"; } catch (e) {}
-      if (OK.indexOf(saved) < 0) saved = "current";
+      var saved = "studio";
+      try { saved = localStorage.getItem(KEY) || "studio"; } catch (e) {}
+      if (OK.indexOf(saved) < 0) saved = "studio";
       document.documentElement.setAttribute("data-theme", saved);
     })();
   </script>
@@ -626,9 +626,9 @@
       <p>Gaming, Tech, Emulation, With a Heart of Gold. <span id="year">2026</span></p>
     </div>
     <div class="theme-switch" role="radiogroup" aria-label="Color theme">
-      <button type="button" role="radio" data-set-theme="current" aria-checked="true">Current</button>
+      <button type="button" role="radio" data-set-theme="current" aria-checked="false">Current</button>
       <span aria-hidden="true">·</span>
-      <button type="button" role="radio" data-set-theme="studio" aria-checked="false">Studio</button>
+      <button type="button" role="radio" data-set-theme="studio" aria-checked="true">Studio</button>
       <span aria-hidden="true">·</span>
       <button type="button" role="radio" data-set-theme="dark" aria-checked="false">Dark</button>
     </div>

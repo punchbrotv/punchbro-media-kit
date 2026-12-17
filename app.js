@@ -10,14 +10,14 @@ if (year) {
   var KEY = "punchbro-media-kit-theme";
   var OK = ["current", "studio", "dark"];
   function apply(t) {
-    if (OK.indexOf(t) < 0) t = "current";
+    if (OK.indexOf(t) < 0) t = "studio";
     document.documentElement.setAttribute("data-theme", t);
     document.querySelectorAll("[data-set-theme]").forEach(function (b) {
       b.setAttribute("aria-checked", String(b.dataset.setTheme === t));
     });
   }
-  var saved = "current";
-  try { saved = localStorage.getItem(KEY) || "current"; } catch (e) {}
+  var saved = "studio";
+  try { saved = localStorage.getItem(KEY) || "studio"; } catch (e) {}
   apply(saved);
   var group = document.querySelector(".theme-switch");
   if (!group) return;
